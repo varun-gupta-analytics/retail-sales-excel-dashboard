@@ -1,9 +1,18 @@
-# Retail Sales Excel Dashboard
+# Retail Sales Performance Dashboard (Excel)
 
-Interactive Excel dashboard analysing monthly sales, profit, orders, regions and product categories using Pivot-style summaries, formulas and charts.
+A professional Excel dashboard analysing retail sales, profit, quantity and discount performance across months, regions and product categories.
+
+## Dashboard Features
+- KPI cards: Total Sales, Total Profit, Total Quantity, Average Discount
+- Monthly sales trend line chart
+- Region-wise sales bar chart
+- Category-wise profit chart
+- Sales share pie chart
+- Filterable raw data with formulas and summary tables
+- Business insights sheet
 
 ## Tools
-Microsoft Excel, formulas, charts, dashboard design
+Microsoft Excel, formulas (SUMIF, AVERAGE), charts, dashboard design
 
 ## Author
 Varun Gupta
